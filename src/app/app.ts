@@ -63,7 +63,7 @@ export class AppComponent {
   apiResponse: any = null;
   apiError: any = null;
 
-  private apiUrl = 'http://localhost:5298/api/submissions'
+  private apiUrl = 'https://app-invoice-gateway-dev-bndxhnbsghhcbddn.centralindia-01.azurewebsites.net/api/submissions'
 
   onSubmit() {
     const payload = { name: this.name.trim() };
